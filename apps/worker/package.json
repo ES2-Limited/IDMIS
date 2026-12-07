@@ -12,17 +12,17 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.1174.0",
+    "@aws-sdk/client-s3": "^3.1185.0",
     "@idmis/contracts": "workspace:*",
     "@idmis/db": "workspace:*",
-    "bullmq": "^6.7.8",
+    "bullmq": "^6.7.12",
     "exceljs": "^4.4.0",
-    "ioredis": "^6.0.0",
-    "playwright-core": "^1.65.1"
+    "ioredis": "^6.1.1",
+    "playwright-core": "^1.65.2"
   },
   "devDependencies": {
     "@idmis/config": "workspace:*",
-    "@types/node": "^22.20.5",
+    "@types/node": "^22.20.7",
     "@types/pdf-parse": "^1.1.5",
     "pdf-parse": "^2.4.5",
     "tsup": "^9.0.0",
